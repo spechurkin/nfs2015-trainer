@@ -1,0 +1,26 @@
+{
+  "exe_sha256": "92aa6ff4b5f8d0f033ca7e88cb86cc64b42b1d2412c4294905eb22950616e4df",
+  "captured_from": "Native constructor disassembly, November 10 2026",
+  "hooks": [
+    {
+      "kind": "moneyDebug",
+      "rva": "0x42f2110",
+      "bytes": "48 89 d8 88 93 a1 01 00 00"
+    },
+    {
+      "kind": "repDebug",
+      "rva": "0x42f2498",
+      "bytes": "48 89 d8 88 8b 99 01 00 00"
+    },
+    {
+      "kind": "repKeepers",
+      "rva": "0x42c2006",
+      "bytes": "48 89 d8 88 8b d8 01 00 00"
+    },
+    {
+      "kind": "participantManagers",
+      "rva": "0x40111bb",
+      "bytes": "48 89 d8 48 89 93 c0 01 00 00"
+    }
+  ]
+}

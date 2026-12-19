@@ -1,0 +1,13 @@
+{
+  "exe_sha256": "92aa6ff4b5f8d0f033ca7e88cb86cc64b42b1d2412c4294905eb22950616e4df",
+  "captured_from": "ClientRaceVehicleComponent::writeAuthoritativeMove live disassembly",
+  "function_rva": "0x41aec90",
+  "signature_rva": "0x41aed84",
+  "hook_rva": "0x41aed89",
+  "prefix_rva": "0x41aed7d",
+  "prefix_bytes": "48 8d 55 a0 48 89 d9",
+  "signature_bytes": "e8 c7 51 92 ff 48 89 c2 41 b9 0f 05 4e c3 4c 8d 44 24 30 48 89 f1",
+  "hook_bytes": "48 89 c2 41 b9 0f 05 4e c3",
+  "suffix_rva": "0x41aed9a",
+  "suffix_bytes": "45 8d 89 f6 fa b1 3c e8"
+}
