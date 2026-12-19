@@ -1,0 +1,17 @@
+# Runtime and research artifacts
+artifacts/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Rust
+target/
+
+# IDEs and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

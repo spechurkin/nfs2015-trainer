@@ -1,0 +1,16 @@
+[project]
+name = "nfs2015-trainer"
+version = "0.2.0"
+description = "Cheat Engine 7.6 Lua trainer for Need for Speed (2015): Money, REP, and Drift Multiplier."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+extend-exclude = ["dist", "artifacts", "research/asset_probe"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W"]
+ignore = ["E501"]
