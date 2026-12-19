@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+    branches: [master, main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Check Python syntax
+        run: python -m compileall -q scripts tests research/scripts
+
+      - name: Validate JSON fixtures
+        run: python -c "import json, pathlib; [json.loads(p.read_text(encoding='utf-8')) for p in pathlib.Path('tests/fixtures').glob('*.json')]"
+
+      - name: Validate Cheat Engine table XML
+        run: python -c "import xml.etree.ElementTree as ET; ET.parse('NFS2015Trainer.CT')"
+
+      - name: Check generated bundle is up to date
+        run: python scripts/build_trainer.py --check
